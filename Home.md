@@ -1,5 +1,6 @@
 Welcome to the tomosta-react-sample wiki!
 
+```html
 <div class="cont">
   <h1>
     <div class="display"><p>0</p></div>
@@ -15,6 +16,7 @@ Welcome to the tomosta-react-sample wiki!
 
   <p><a href="https://www.youtube.com/watch?v=Zo_IIzj93xc">React入門 #04：JSXで HTMLを作ろう</a></p>
 </div>
+```
 
 
 ```js
